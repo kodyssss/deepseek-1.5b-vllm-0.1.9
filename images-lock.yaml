@@ -1,0 +1,42 @@
+apiVersion: v0
+kind: ImagesLock
+metadata:
+  generatedAt: "2026-04-06T14:40:15.722551716Z"
+  generatedBy: SUSE LLC
+chart:
+  name: vllm
+  version: 0.1.9
+  appVersion: 0.13.0
+images:
+  - name: bci-busybox
+    image: dp.apps.rancher.io/containers/bci-busybox:15.7-19.10
+    chart: vllm
+    digests:
+      - digest: sha256:4314d397acbe5cdba88181b8b61c5747550f610bcca92a2ec994b0cdb7943f89
+        arch: linux/amd64
+      - digest: sha256:a036d331a06462978aa8de1a9220d20948a63c070b70471228e1396946d548e4
+        arch: linux/arm64
+  - name: lmcache-lmstack-router
+    image: dp.apps.rancher.io/containers/lmcache-lmstack-router:0.1.6-3.42
+    chart: vllm
+    digests:
+      - digest: sha256:13bd48a8ba344d5778da859ddcecb6f8abf4d706e0d572d588b1fd9605a53b4c
+        arch: linux/amd64
+      - digest: sha256:f384453712f970254514d23d656a28f883c1094e73c0f35f0e295db11728ae55
+        arch: linux/arm64
+  - name: lmcache-vllm-openai
+    image: dp.apps.rancher.io/containers/lmcache-vllm-openai:0.3.2-4.3
+    chart: vllm
+    digests:
+      - digest: sha256:4e0a0df5fbb77ecbb7aee7253f6509579d766b1765df521692a24c0f1797c16e
+        arch: linux/amd64
+      - digest: sha256:dfffb2dcf0a9144f51eba2bcc88abee3e59ad2ea639e75c06d7023b2a66def65
+        arch: linux/arm64
+  - name: vllm-openai
+    image: dp.apps.rancher.io/containers/vllm-openai:0.13.0-5.3
+    chart: vllm
+    digests:
+      - digest: sha256:d188a8d72e97bc925d5989bde70d071a8cff5f4903179e8a0ba22d0be7adad34
+        arch: linux/amd64
+      - digest: sha256:29331648cefd47fa0a7680b9c0bbbb8f7ec86ea96c52471ce664849876a1cc3e
+        arch: linux/arm64
